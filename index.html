@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>offerto — AI-суфлёр для отдела продаж</title>
+  <meta name="description" content="offerto слышит каждый звонок: подсказывает менеджеру во время разговора, разбирает беседу, ведёт CRM и обучает новичков на AI-тренажёре. Сделано для Казахстана." />
+  <link rel="icon" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand"><img src="logo.png" alt="offerto" width="30" height="30" /><span>offerto</span></a>
+      <nav class="nav">
+        <a href="#features">Возможности</a>
+        <a href="#how">Как это работает</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#lead" class="btn btn-gold btn-sm">Оставить заявку</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="badge"><span class="dot"></span> Доступ открыт · данные в РК · русский язык</div>
+        <h1>Невидимый AI-суфлёр<br /><span class="gold-grad">на каждом звонке</span></h1>
+        <p class="lede">offerto слышит разговор и за 1,5 секунды шёпотом подсказывает менеджеру, как отработать возражение. После звонка сам разбирает беседу, ведёт CRM и показывает руководителю, где теряются деньги.</p>
+        <div class="hero-cta">
+          <a href="#lead" class="btn btn-gold btn-lg">Оставить заявку →</a>
+          <a href="#cases" class="btn btn-ghost-light btn-lg">Посмотреть кейсы</a>
+        </div>
+        <p class="hero-sub">Свяжемся в течение дня · покажем на ваших звонках · запуск за 10 минут</p>
+      </div>
+
+      <!-- Мокап звонка -->
+      <div class="mockup">
+        <div class="mockup-head">
+          <div class="mockup-live"><span class="rec"></span> Live-звонок</div>
+          <div class="mockup-timer"><span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i></span> 04:37</div>
+        </div>
+        <div class="mockup-chat">
+          <div class="bub them">…в целом нам подходит, но у конкурентов я видел на двадцать процентов дешевле</div>
+          <div class="bub us">Понимаю вас. А сервис и установка у них входят в цену?</div>
+        </div>
+        <div class="hint-card">
+          <div class="hint-label">⚠ Возражение · подсказка AI <span class="hint-time">за 1.5 с</span></div>
+          <p>Скажи: в нашу цену входят установка и год сервиса — у конкурентов это платно, +15–20% к их цене. Предложи расчёт полной стоимости за 2 года.</p>
+        </div>
+        <p class="mockup-note">Менеджер видит подсказки на экране — клиент их не слышит</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Технологии -->
+  <section class="tech-strip">
+    <div class="container">
+      <p class="eyebrow center dim">Технологии за продуктом</p>
+      <div class="tech-row" id="techRow"></div>
+    </div>
+  </section>
+
+  <!-- Метрики -->
+  <section class="metrics">
+    <div class="container metrics-grid" id="metricsGrid"></div>
+  </section>
+
+  <!-- Проблема -->
+  <section class="problem">
+    <div class="container">
+      <p class="eyebrow center gold">Знакомая ситуация?</p>
+      <h2 class="center light">Деньги теряются на звонках —<br class="only-desktop" /> и этого почти никто не видит</h2>
+      <div class="problem-grid" id="problemGrid"></div>
+      <p class="sources">Источники: Salesforce State of Sales, Invesp, Peak Sales Recruiting, Level AI</p>
+    </div>
+  </section>
+
+  <!-- Возможности -->
+  <section id="features" class="section">
+    <div class="container">
+      <p class="eyebrow center gold-dark">Возможности</p>
+      <h2 class="center">Один сервис вместо прослушки, тренера и администратора CRM</h2>
+      <div class="feature-grid" id="featureGrid"></div>
+    </div>
+  </section>
+
+  <!-- AI-тренажёр -->
+  <section id="training" class="section">
+    <div class="container">
+      <div class="training-banner">
+        <div class="training-glow" aria-hidden="true"></div>
+        <div class="training-grid">
+          <div>
+            <span class="pill-new">Новое</span>
+            <h2 class="light">AI-тренажёр: из новичка — <span class="gold-grad">профессиональный менеджер</span></h2>
+            <p class="lede dim">AI играет вашего клиента — голосом, в характере психотипа DISC, по вашим ценам и скриптам. Менеджер отрабатывает «дорого» и «я подумаю» на тренажёре, а не на реальных лидах, и получает разбор с оценкой после каждого спарринга.</p>
+            <div class="chips" id="trainChips"></div>
+            <a href="#lead" class="btn btn-gold" style="margin-top:26px">Оставить заявку →</a>
+          </div>
+          <div class="train-mock">
+            <div class="train-mock-head"><span>🎓 Тренировка · холодный звонок</span><span class="tag-hard">D · Жёсткий</span></div>
+            <div class="mockup-chat">
+              <div class="bub us">…при этом наши клиенты экономят до 30% на печати. Интересно посчитать на ваших цифрах?</div>
+              <div class="bub them">У меня нет времени на расчёты. И вообще, у нас уже есть поставщик.</div>
+              <div class="bub us">Поэтому и звоню: расчёт займёт 15 минут, а если сэкономлю треть бюджета — поставщика будет с чем сравнить…</div>
+            </div>
+            <div class="verdict"><b>Разбор: 8/10.</b> Возражение «есть поставщик» отработано. Добавь конкретный слот встречи.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Как работает -->
+  <section id="how" class="section alt">
+    <div class="container">
+      <p class="eyebrow center gold-dark">Как работает</p>
+      <h2 class="center">Запуск за 4 шага</h2>
+      <p class="center muted">Никакого «внедрения на полгода» — всё настраивается за один кофе</p>
+      <div class="steps-grid" id="stepsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Кейсы -->
+  <section id="cases" class="section">
+    <div class="container">
+      <p class="eyebrow center gold-dark">Реальные кейсы</p>
+      <h2 class="center">Кейсы пилотов</h2>
+      <p class="center muted">Первые компании уже прошли пилот — вот их цифры за два месяца</p>
+      <div class="cases-grid" id="casesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Отзывы -->
+  <section class="section alt">
+    <div class="container">
+      <h2 class="center">Что говорят первые пользователи</h2>
+      <div class="testi-grid" id="testiGrid"></div>
+    </div>
+  </section>
+
+  <!-- ROI -->
+  <section id="roi" class="section">
+    <div class="container">
+      <h2 class="center">Сколько сделок вы теряете каждый месяц?</h2>
+      <p class="center muted">Подвигайте ползунки — увидите упущенную выручку и окупаемость</p>
+      <div class="roi-grid">
+        <div class="roi-inputs">
+          <label class="roi-field">
+            <span class="roi-row"><span>Менеджеров в отделе</span><b id="v_managers">5 чел.</b></span>
+            <input type="range" id="managers" min="1" max="30" step="1" value="5" />
+          </label>
+          <label class="roi-field">
+            <span class="roi-row"><span>Звонков в день на менеджера</span><b id="v_calls">15 зв.</b></span>
+            <input type="range" id="callsPerDay" min="5" max="60" step="5" value="15" />
+          </label>
+          <label class="roi-field">
+            <span class="roi-row"><span>Средний чек сделки</span><b id="v_check">500 000 ₸</b></span>
+            <input type="range" id="avgCheck" min="50000" max="5000000" step="50000" value="500000" />
+          </label>
+          <label class="roi-field">
+            <span class="roi-row"><span>Конверсия звонка в сделку</span><b id="v_conv">10 %</b></span>
+            <input type="range" id="conversion" min="2" max="30" step="1" value="10" />
+          </label>
+        </div>
+        <div class="roi-result">
+          <div>
+            <div class="roi-cap">Сделки, которые сейчас теряются на «сдался после первого возражения»*</div>
+            <div class="roi-big">+<span id="r_recover">2</span> <span class="roi-unit">сделок/мес</span></div>
+            <div class="roi-cap" style="margin-top:16px">Дополнительная выручка</div>
+            <div class="roi-mid"><span id="r_revenue">1 100 000</span> ₸/мес</div>
+            <div class="roi-foot">
+              <span>offerto для <span id="r_seats">5</span> мест: <b id="r_cost">299 500 ₸/мес</b></span>
+              <span class="roi-badge">окупается ×<span id="r_roi">4</span></span>
+            </div>
+          </div>
+          <div>
+            <a href="#lead" class="btn btn-gold btn-full">Вернуть эти сделки →</a>
+            <p class="roi-note">* Оценка: 44% менеджеров не делают повторного касания после возражения (Peak Sales Recruiting); в расчёте — возврат лишь каждой четвёртой из этих сделок (<span id="r_now">165</span> сделок/мес у вас сейчас).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Тарифы -->
+  <section id="pricing" class="section alt">
+    <div class="container">
+      <p class="eyebrow center gold-dark">Цены</p>
+      <h2 class="center">Тарифы</h2>
+      <p class="center muted">Одна возвращённая сделка в месяц окупает подписку всего отдела. 3 дня бесплатно · при оплате за год — скидка 20%.</p>
+      <div class="pricing-grid" id="pricingGrid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container narrow">
+      <h2 class="center">Частые вопросы</h2>
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- Форма заявки -->
+  <section id="lead" class="lead-section">
+    <div class="lead-glow" aria-hidden="true"></div>
+    <div class="container narrow center-block">
+      <span class="wave big"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <h2 class="light">Узнайте, что происходит в звонках вашего отдела</h2>
+      <p class="lede dim center">Оставьте контакты — покажем offerto на ваших звонках и подключим к пилоту.</p>
+      <form class="lead-form" id="leadForm">
+        <div class="lead-row">
+          <input id="lf_name" type="text" placeholder="Ваше имя *" maxlength="80" required />
+          <input id="lf_company" type="text" placeholder="Компания" maxlength="100" />
+        </div>
+        <input id="lf_contact" type="text" placeholder="Телефон, WhatsApp или email *" maxlength="120" required />
+        <textarea id="lf_message" rows="3" maxlength="500" placeholder="Сколько менеджеров в отделе продаж? Что хотите улучшить? (необязательно)"></textarea>
+        <button type="submit" class="btn btn-gold btn-lg btn-full">Оставить заявку →</button>
+        <p class="lead-note">Свяжемся в течение дня. Данные — только для связи, не передаём третьим лицам.</p>
+      </form>
+      <div class="lead-done" id="leadDone" hidden>
+        <div class="check">✓</div>
+        <h3>Заявка почти отправлена</h3>
+        <p>Открылось письмо с вашими контактами — нажмите «Отправить» в почте, и мы свяжемся с вами в течение дня. Если письмо не открылось, напишите напрямую: <a href="mailto:igrobzor974@gmail.com">igrobzor974@gmail.com</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="brand dark"><img src="logo.png" alt="offerto" width="28" height="28" /><span>offerto</span></a>
+        <p class="footer-about">AI-помощник для отделов продаж: live-подсказки, разбор звонков, авто-CRM и аналитика для руководителя.</p>
+      </div>
+      <div>
+        <div class="footer-title">Продукт</div>
+        <ul><li><a href="#features">Возможности</a></li><li><a href="#pricing">Тарифы</a></li><li><a href="#faq">FAQ</a></li></ul>
+      </div>
+      <div>
+        <div class="footer-title">Контакты</div>
+        <ul>
+          <li><a href="mailto:igrobzor974@gmail.com">igrobzor974@gmail.com</a></li>
+          <li>Алматы, Казахстан</li>
+          <li class="muted-line">🛡 Данные — на территории РК</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 offerto. Все права защищены.</span>
+      <span>Закон РК № 94-V «О персональных данных и их защите» — соблюдается</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
